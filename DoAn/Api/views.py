@@ -8,7 +8,6 @@ from .models import Blog_Api
 
 
 @api_view(['GET'])
-
 def blog_api_list(request):
     if request.method == 'GET' :
         blogs = Blog_Api.objects.all().order_by('-id')
